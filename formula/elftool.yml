@@ -1,0 +1,5 @@
+summary: A command-line tool to manipulate ELF files
+webpage: https://github.com/leleliu008/elftool
+version: 2026.12.19
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.4-amd64/releases/download/2026.12.20/elftool-2026.12.19-netbsd-9.4-amd64.release.tar.xz
+bin-sha: 61f9d396bddef5f9dde089e358961e55ee9bd266ab27b6c34133898e61948981
