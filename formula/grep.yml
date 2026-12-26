@@ -1,5 +1,5 @@
 summary: GNU grep, egrep and fgrep
 webpage: https://www.gnu.org/software/grep
 version: 3.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.4-amd64/releases/download/2026.12.20/grep-3.12-netbsd-9.4-amd64.release.tar.xz
-bin-sha: c4ee63c1612590c4ac98df40d395e4964df448cccf3e8105fd41ff6968d1312e
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.4-amd64/releases/download/2026.12.26/grep-3.12-netbsd-9.4-amd64.release.tar.xz
+bin-sha: a1366af337105e609892c776b740cf167be0805c622d053883e54a826bfe543a
