@@ -1,5 +1,5 @@
 summary: Clone of cat(1) with syntax highlighting and Git integration
 webpage: https://github.com/sharkdp/bat
 version: 0.27.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.4-amd64/releases/download/2026.12.26/bat-0.27.0-netbsd-9.4-amd64.release.tar.xz
-bin-sha: 2ce715a9f678acd260afbda052c85e0c80c0f4aa748bfacee78728276a092e53
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.4-amd64/releases/download/2027.01.02/bat-0.27.0-netbsd-9.4-amd64.release.tar.xz
+bin-sha: 6eea9aa24ef8a7a51665b39f2200be0020fd98a3ace3fc6bfd7eeda1722e996c

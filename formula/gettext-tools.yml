@@ -1,5 +1,5 @@
 summary: GNU internationalization (i18n) and localization (l10n) library
 webpage: https://www.gnu.org/software/gettext
 version: 1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.4-amd64/releases/download/2026.12.26/gettext-tools-1.0-netbsd-9.4-amd64.release.tar.xz
-bin-sha: 51becd81dbe9b5483a8b86949df3d8daeaa87004b7882ffd4ea856b4be5a05f3
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.4-amd64/releases/download/2027.01.02/gettext-tools-1.0-netbsd-9.4-amd64.release.tar.xz
+bin-sha: 98cff10064fc6f7a55afad88985e85fb205cc823b2363b9c570b6988c92753dd

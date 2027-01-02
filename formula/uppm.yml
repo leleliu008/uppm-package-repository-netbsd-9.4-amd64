@@ -1,5 +1,5 @@
 summary: Universal Prebuild Package Manager
 webpage: https://github.com/leleliu008/uppm
 version: 0.17.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.4-amd64/releases/download/2026.12.26/uppm-0.17.0-netbsd-9.4-amd64.release.tar.xz
-bin-sha: 99a3523c8836bb91394249ae272f3e155c15de0b352586b3d82308c09d5507ac
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.4-amd64/releases/download/2027.01.02/uppm-0.17.0-netbsd-9.4-amd64.release.tar.xz
+bin-sha: 33e043941deba92bb564fe09d5b60be6681e374ed3e10ef12968f0f5f7c354ef
